@@ -1,0 +1,10 @@
+faiss-cpu
+anthropic
+langchain-text-splitters
+matplotlib
+numpy
+openai
+PyPDF2
+python-dotenv
+sentence-transformers
+umap-learn
